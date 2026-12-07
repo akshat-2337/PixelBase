@@ -17,7 +17,6 @@ import {
   X,
 } from 'lucide-react'
 import { Brand } from './components/Brand'
-import { Cursor } from './components/Cursor'
 import { Landing } from './features/upload/Landing'
 import { UploadArea, ImportStatus } from './features/upload/UploadArea'
 import { useImport } from './features/upload/useImport'
@@ -75,7 +74,6 @@ export default function App() {
   }
   return (
     <>
-      <Cursor />
       <a href="#main" className="skip-link">
         Skip to content
       </a>
